@@ -1,0 +1,213 @@
+{ "sentence": [
+  {
+    "id": 1,
+    "level": 1,
+    "sentence": "오늘 날씨가 정말 화창합니다",
+    "words": ["오늘", "날씨가", "정말", "화창합니다"],
+    "initialConsonant": ["ㅇ", "ㄴ", "ㅈ", "ㅎ"]
+  },
+  {
+    "id": 2,
+    "level": 1,
+    "sentence": "맛있는 점심 식사를 하셨나요",
+    "words": ["맛있는", "점심", "식사를", "하셨나요"],
+    "initialConsonant": ["ㅁ", "ㅈ", "ㅅ", "ㅎ"]
+  },
+  {
+    "id": 3,
+    "level": 1,
+    "sentence": "건강을 위해 매일 산책을 해요",
+    "words": ["건강을", "위해", "매일", "산책을", "해요"],
+    "initialConsonant": ["ㄱ", "ㅇ", "ㅁ", "ㅅ", "ㅎ"]
+  },
+  {
+    "id": 4,
+    "level": 2,
+    "sentence": "신은 준비하는 사람에게만 빛나는 보석을 준다",
+    "words": [],
+    "initialConsonant": ["ㅅ", "ㅈ", "ㅅ", "ㅂ", "ㅂ", "ㅈ"]
+  },
+  {
+    "id": 5,
+    "level": 1,
+    "sentence": "지혜를 얻는 것이 금을 얻는 것보다 낫다",
+    "words": [],
+    "initialConsonant": ["ㅈ", "ㅇ", "ㄱ", "ㄱ", "ㅇ", "ㄱ", "ㄴ"]
+  },
+  {
+    "id": 6,
+    "level": 1,
+    "sentence": "가장 큰 승리는 내가 나를 이기는 것이다",
+    "words": [],
+    "initialConsonant": ["ㄱ", "ㅋ", "ㅅ", "ㄴ", "ㄴ", "ㅇ", "ㄱ"]
+  },
+  {
+    "id": 7,
+    "level": 1,
+    "sentence": "행복은 진실한 마음에서만 우러 나온다",
+    "words": [],
+    "initialConsonant": ["ㅎ", "ㅈ", "ㅁ", "ㅇ", "ㄴ"]
+  },
+  {
+    "id": 8,
+    "level": 1,
+    "sentence": "사람은 책을 만들고 책은 사람을 만든다",
+    "words": [],
+    "initialConsonant": ["ㅅ", "ㅊ", "ㅁ", "ㅊ", "ㅅ", "ㅁ"]
+  },
+  {
+    "id": 9,
+    "level": 1,
+    "sentence": "진실한 생각에서 진실한 말과 행동이 나온다",
+    "words": [],
+    "initialConsonant": ["ㅈ", "ㅅ", "ㅈ", "ㅁ", "ㅎ", "ㄴ"]
+  },
+  {
+    "id": 10,
+    "level": 1,
+    "sentence": "뜻있는 자는 이루고 노력하는 자는 얻는다",
+    "words": [],
+    "initialConsonant": ["ㄸ", "ㅈ", "ㅇ", "ㄴ", "ㅈ", "ㅇ"]
+  },
+  {
+    "id": 11,
+    "level": 1,
+    "sentence": "그릇됨을 깨달으면 상냥한 마음이 나타난다",
+    "words": [],
+    "initialConsonant": ["ㄱ", "ㄲ", "ㅅ", "ㅁ", "ㄴ"]
+  },
+  {
+    "id": 12,
+    "level": 1,
+    "sentence": "태산을 넘으면 그 다음엔 평지가 보인다",
+    "words": [],
+    "initialConsonant": ["ㅌ", "ㄴ", "ㄱ", "ㄷ", "ㅍ", "ㅂ"]
+  },
+  {
+    "id": 13,
+    "level": 2,
+    "sentence": "인생에서 가장 행복한 시간은 일에 몰두하고 있을 때다",
+    "words": [],
+    "initialConsonant": ["ㅇ", "ㄱ", "ㅎ", "ㅅ", "ㅇ", "ㅁ", "ㅇ", "ㄸ"]
+  },
+  {
+    "id": 14,
+    "level": 2,
+    "sentence": "군자는 옳은 일에 민첩하고 소인은 이익에 예민하다",
+    "words": [],
+    "initialConsonant": ["ㄱ", "ㅇ", "ㅇ", "ㅁ", "ㅅ", "ㅇ", "ㅇ"]
+  },
+  {
+    "id": 15,
+    "level": 2,
+    "sentence": "단단한 돌이나 쇠는 높은 곳에서 떨어지면 깨지기 쉽다",
+    "words": [],
+    "initialConsonant": ["ㄷ", "ㄷ", "ㅅ", "ㄴ", "ㄱ", "ㄸ", "ㄲ", "ㅅ"]
+  },
+  {
+    "id": 16,
+    "level": 1,
+    "sentence": "알록달록 단풍으로 곱게 물든 산길을 걸어요",
+    "words": [],
+    "initialConsonant": ["ㅇ", "ㄷ", "ㄱ", "ㅁ", "ㅅ", "ㄱ"]
+  },
+  {
+    "id": 17,
+    "level": 1,
+    "sentence": "삶은 우리 자신이 만드는 것이다",
+    "words": [],
+    "initialConsonant": ["ㅅ", "ㅇ", "ㅈ", "ㅁ", "ㄱ"]
+  },
+  {
+    "id": 18,
+    "level": 1,
+    "sentence": "사슴 가족이 오순도순 소풍을 나왔어요",
+    "words": [],
+    "initialConsonant": ["ㅅ", "ㄱ", "ㅇ", "ㅅ", "ㄴ"]
+  },
+  {
+    "id": 19,
+    "level": 1,
+    "sentence": "어제 친구를 만나 오랜만에 즐거운 시간을 보냈어요",
+    "words": [],
+    "initialConsonant": ["ㅇ", "ㅊ", "ㅁ", "ㅇ", "ㅈ", "ㅅ", "ㅂ"]
+  },
+  {
+    "id": 20,
+    "level": 1,
+    "sentence": "귀여운 노란 오리들이 물 위를 헤엄치고 있어요",
+    "words": [],
+    "initialConsonant": ["ㄱ", "ㄴ", "ㅇ", "ㅁ", "ㅇ", "ㅎ", "ㅇ"]
+  },
+  {
+    "id": 21,
+    "level": 1,
+    "sentence": "주방 냉장고에 맛있는 과일들이 있어요",
+    "words": [],
+    "initialConsonant": ["ㅈ", "ㄴ", "ㅁ", "ㄱ", "ㅇ"]
+  },
+  {
+    "id": 22,
+    "level": 2,
+    "sentence": "거실에 켜져 있는 텔레비젼을 리모콘을 찾아 꺼 주세요",
+    "words": [],
+    "initialConsonant": ["ㄱ", "ㅋ", "ㅇ", "ㅌ", "ㄹ", "ㅊ", "ㄲ", "ㅈ"]
+  },
+  {
+    "id": 23,
+    "level": 3,
+    "sentence": "주말에 아이들과 놀이공원에서 놀이기구도 타고 즐거운 시간을 보냈어요",
+    "words": [],
+    "initialConsonant": ["ㅈ", "ㅇ", "ㄴ", "ㄴ", "ㅌ", "ㅈ", "ㅅ", "ㅂ"]
+  },
+  {
+    "id": 24,
+    "level": 1,
+    "sentence": "노란 은행이 곱게 물든 가로수길을 걸었어요",
+    "words": [],
+    "initialConsonant": ["ㄴ", "ㅇ", "ㄱ", "ㅁ", "ㄱ", "ㄱ"]
+  },
+  {
+    "id": 25,
+    "level": 1,
+    "sentence": "정원에 노란 가을 국화가 곱게 피어 있어요",
+    "words": [],
+    "initialConsonant": ["ㅈ", "ㄴ", "ㄱ", "ㄱ", "ㄱ", "ㅍ", "ㅇ"]
+  },
+  {
+    "id": 26,
+    "level": 1,
+    "sentence": "새벽 일찍 뒷산에서 고사리를 뜯어 왔어요",
+    "words": [],
+    "initialConsonant": ["ㅅ", "ㅇ", "ㄷ", "ㄱ", "ㄸ", "ㅇ"]
+  },
+  {
+    "id": 27,
+    "level": 1,
+    "sentence": "아름다운 입술을 갖고 싶다면 친절한 말을 하라",
+    "words": [],
+    "initialConsonant": ["ㅇ", "ㅇ", "ㄱ", "ㅅ", "ㅊ", "ㅁ", "ㅎ"]
+  },
+  {
+    "id": 28,
+    "level": 2,
+    "sentence": "사랑스러운 눈을 갖고 싶다면 사람들에게서 좋은 점을 보라",
+    "words": [],
+    "initialConsonant": ["ㅅ", "ㄴ", "ㄱ", "ㅅ", "ㅅ", "ㅈ", "ㅈ", "ㅂ"]
+  },
+  {
+    "id": 29,
+    "level": 1,
+    "sentence": "편안한 자세로 척추를 곧게 펴고 앉습니다",
+    "words": [],
+    "initialConsonant": ["ㅍ", "ㅈ", "ㅊ", "ㄱ", "ㅍ", "ㅇ"]
+  },
+  {
+    "id": 30,
+    "level": 1,
+    "sentence": "단풍이 빨갛게 물든 가을날 등산을 했어요",
+    "words": [],
+    "initialConsonant": ["ㄷ", "ㅃ", "ㅁ", "ㄱ", "ㄷ", "ㅎ"]
+  }
+]
+}
